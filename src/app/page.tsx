@@ -7,13 +7,15 @@ const subjects = [
   { number: "02", title: "English & literacy", detail: "Strengthen reading, writing, comprehension, and communication." },
   { number: "03", title: "Science", detail: "Explore key concepts in biology, chemistry, and physics with clarity." },
   { number: "04", title: "Exam support", detail: "Focused practice and guidance for important assessments." },
+  { number: "05", title: "Digital skills", detail: "Explore computer studies and coding fundamentals." },
+  { number: "06", title: "Creative skills", detail: "Explore content creation, video editing, graphics, and music." },
 ];
 
 export default function Home() {
   return (
     <main>
       <section className="hero" aria-labelledby="hero-title">
-        <Image src="/online-tutoring-hero.png" alt="Student taking notes during an online tutoring session at home" fill priority sizes="100vw" className="hero-image" />
+        <Image src="/images/pexels-online-student-8055497.jpg" alt="Student taking notes during an online tutoring session at home" fill priority sizes="100vw" className="hero-image" />
         <div className="hero-shade" />
         <div className="hero-content page-width">
           <p className="eyebrow light">PREVAILERS ACADEMIA STAR LTD · ONLINE TUTORING</p>

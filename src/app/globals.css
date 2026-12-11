@@ -215,3 +215,48 @@
   .approach-copy h2{font-size:clamp(37px,9vw,53px);overflow-wrap:break-word}
 }
 @media(max-width:360px){.approach-visual{min-height:290px;padding:20px}.visual-quote{font-size:27px}.mobile-nav-trigger{min-width:78px;padding-inline:11px}}
+
+/* Expanded pages and contact paths */
+.footer-top nav{gap:clamp(24px,4vw,70px)}
+.footer-top nav div:last-child{max-width:265px}
+.footer-top nav a,.footer-top nav span{font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+.footer-top nav span{color:#5f6876}
+.program-feature,.feature-split{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}
+.program-feature{margin-bottom:75px}
+.feature-split{padding-block:90px}
+.program-feature-image,.feature-split-image,.enroll-aside-image,.about-learning-image{position:relative;overflow:hidden;background:#e8edf4}
+.program-feature-image,.feature-split-image{aspect-ratio:4/3}
+.program-feature-image img,.feature-split-image img,.enroll-aside-image img,.about-learning-image img{object-fit:cover}
+.program-feature h2,.feature-split h2,.about-learning h2{font:400 clamp(39px,4vw,62px)/1.14 'Playfair Display',Georgia,serif;letter-spacing:-.045em;margin:20px 0}
+.program-feature p,.feature-split p{font-size:14px;line-height:1.85;color:#555;max-width:550px}
+.program-item{grid-template-columns:1fr 145px 100px}
+.program-item>a{font-size:12px;font-weight:700;text-align:right;color:#0b326e;text-decoration:underline;text-underline-offset:4px}
+.program-item>a:hover,.program-item>a:focus-visible{color:#a57914}
+.enroll-aside-image{aspect-ratio:4/3;margin-top:32px;max-width:435px}
+.enroll-aside-note{margin-top:35px}
+.team-card-copy p{font-size:12px;line-height:1.6;color:#5b6575;margin:15px 0 0}
+.about-learning{padding-block:100px}
+.about-learning-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:35px}
+.about-learning-image{aspect-ratio:4/3}
+.about-learning>p{font-size:12px;color:#687180}
+.role-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.role-grid article{background:#f0f4f9;padding:30px;border-top:3px solid #d7aa36}
+.role-grid span{font-size:10px;letter-spacing:.13em;font-weight:700;color:#9a731b}
+.role-grid h3{font:400 27px 'Playfair Display',Georgia,serif;margin:25px 0 10px}
+.role-grid p{font-size:13px;line-height:1.7;color:#555;margin:0}
+.feature-split a{text-decoration:underline;text-underline-offset:4px}
+.form-status a{text-decoration:underline}
+@media(max-width:1200px){.desktop-nav{display:none}.mobile-nav{display:block;margin-left:auto;height:100%}}
+@media(max-width:900px){.footer-top{display:block}.footer-top nav{margin-top:35px}.program-feature,.feature-split{gap:5%}}
+@media(max-width:700px){.program-feature,.feature-split{grid-template-columns:1fr;gap:25px}.program-feature{margin-bottom:55px}.feature-split{padding-block:70px}.program-item{grid-template-columns:1fr auto}.program-item>a{white-space:nowrap}.program-feature h2,.feature-split h2,.about-learning h2{font-size:clamp(38px,9vw,54px)}.about-learning{padding-block:75px}.about-learning-grid,.role-grid{grid-template-columns:1fr}.role-grid{margin-top:35px}.footer-top nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}.footer-top nav div:last-child{grid-column:1/-1;max-width:none}}
+
+/* Desktop academy dropdown */
+.desktop-nav .nav-dropdown{position:relative;height:100%;border-left:1px solid #eceae7}
+.desktop-nav .nav-dropdown-trigger{height:100%;display:flex;align-items:center;gap:10px;padding:0 23px;font-size:12px;font-weight:700;border:0;background:#fff;color:#0b326e;white-space:nowrap;cursor:pointer}
+.desktop-nav .nav-dropdown-trigger svg{transition:transform .2s}
+.desktop-nav .nav-dropdown[data-open="true"] .nav-dropdown-trigger{background:#f0f4fa}
+.desktop-nav .nav-dropdown[data-open="true"] .nav-dropdown-trigger svg{transform:rotate(180deg)}
+.desktop-nav .nav-dropdown-trigger:focus-visible,.desktop-nav .nav-dropdown-menu a:focus-visible{outline:3px solid #d7aa36;outline-offset:-3px}
+.desktop-nav .nav-dropdown-menu{position:absolute;top:100%;right:0;z-index:120;width:225px;display:flex;flex-direction:column;padding:9px;background:#fff;box-shadow:0 15px 35px #0b326e24;border:1px solid #e7e9ee;visibility:hidden;opacity:0;transform:translateY(-5px);transition:opacity .18s,transform .18s,visibility .18s}
+.desktop-nav .nav-dropdown[data-open="true"] .nav-dropdown-menu{visibility:visible;opacity:1;transform:translateY(0)}
+.desktop-nav .nav-dropdown-menu a{min-height:44px;padding:10px 13px;border-left:0;font-size:12px;white-space:nowrap}

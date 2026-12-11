@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import MobileMenu from "./mobile-menu";
+import AcademyDropdown from "./academy-dropdown";
 
 const links = [
   { href: "/", label: "Home" },
@@ -8,6 +9,8 @@ const links = [
   { href: "/online-learning", label: "Online learning" },
   { href: "/gallery", label: "Class gallery" },
   { href: "/about", label: "About us" },
+  { href: "/become-a-tutor", label: "Become a tutor" },
+  { href: "/support", label: "Help & support" },
   { href: "/enroll", label: "Enroll now" },
 ];
 
@@ -28,7 +31,9 @@ export default function SiteHeader() {
         </Link>
         <div className="header-note"><span className="red-dot" /> LEARNING BEYOND BORDERS</div>
         <nav className="desktop-nav" aria-label="Main navigation">
-          {links.map((link) => <Link key={link.href} href={link.href} className={link.href === "/enroll" ? "nav-enroll" : undefined}>{link.label}</Link>)}
+          {links.slice(0, 4).map((link) => <Link key={link.href} href={link.href}>{link.label}</Link>)}
+          <AcademyDropdown />
+          <Link href="/enroll" className="nav-enroll">Enroll now</Link>
         </nav>
         <MobileMenu links={links} />
       </header>

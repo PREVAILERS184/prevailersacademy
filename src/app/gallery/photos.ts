@@ -23,4 +23,18 @@ export const classPhotos = [
     title: "Focused practice",
     caption: "Working on a laptop during an online session.",
   },
+  {
+    src: "/images/pexels-young-student-14011470.jpg",
+    alt: "Young learner writing in a notebook at home",
+    title: "Learning from home",
+    caption: "Stock photograph by Samuel Egbe via Pexels.",
+    type: "STOCK PHOTO",
+  },
+  {
+    src: "/images/pexels-online-tutor-5905954.jpg",
+    alt: "Teacher speaking to a learner through her laptop",
+    title: "Guidance online",
+    caption: "Stock photograph by Katerina Holmes via Pexels.",
+    type: "STOCK PHOTO",
+  },
 ] as const;

@@ -22,7 +22,7 @@ export default function MobileMenu({ links }: { links: MenuLink[] }) {
   }, [pathname]);
 
   useEffect(() => {
-    const desktopView = window.matchMedia("(min-width: 901px)");
+    const desktopView = window.matchMedia("(min-width: 1201px)");
     const closeOnDesktop = () => {
       if (desktopView.matches) setOpen(false);
     };

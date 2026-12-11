@@ -37,7 +37,7 @@ export default function GalleryBrowser() {
         {classPhotos.map((item, index) => (
           <button className="class-gallery-card" key={item.src} type="button" onClick={() => setActiveIndex(index)} aria-label={`View photo ${index + 1}: ${item.title}`}>
             <span className="class-gallery-image"><Image src={item.src} alt={item.alt} fill sizes="(max-width: 700px) 100vw, (max-width: 1050px) 50vw, 33vw" /></span>
-            <span className="class-gallery-card-copy"><small>{String(index + 1).padStart(2, "0")} / LIVE CLASS</small><strong>{item.title}</strong><span aria-hidden="true">↗</span></span>
+            <span className="class-gallery-card-copy"><small>{String(index + 1).padStart(2, "0")} / {"type" in item ? item.type : "LIVE CLASS"}</small><strong>{item.title}</strong><span aria-hidden="true">↗</span></span>
           </button>
         ))}
       </div>
