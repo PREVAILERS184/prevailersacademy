@@ -31,13 +31,22 @@ export default function ProgramsPage() {
   const visible = filter === "All programs" ? programs : programs.filter((item) => item.category === filter);
 
   return <main>
-    <section className="page-hero"><div className="page-width"><div className="section-kicker light"><span className="red-dot" /> EXPLORE LEARNING</div><h1>Find your<br /><em>way forward.</em></h1><p>Explore subject areas where online support can help learners practise and grow in confidence.</p></div></section>
-    <section className="programs-content page-width">
-      <div className="program-feature"><div className="program-feature-image"><Image src="/images/pexels-young-student-14011470.jpg" alt="Young learner writing in a notebook at home" fill sizes="(max-width: 700px) 100vw, 42vw" /></div><div><div className="section-kicker"><span className="red-dot" /> FIND YOUR FIT</div><h2>Support for every next step.</h2><p>Browse the areas below, then tell us what you would like to study. We can discuss the right level and availability when you enquire.</p><Link className="text-link" href="/enroll">Ask about a subject <span aria-hidden="true">↗</span></Link></div></div>
-      <div className="programs-intro"><p>From core subjects to digital skills and exam support, choose an area to explore.</p><span>{visible.length.toString().padStart(2,"0")} AREAS OF SUPPORT</span></div>
-      <div className="program-filters" role="group" aria-label="Filter programs">{filters.map((item)=><button key={item} type="button" onClick={()=>setFilter(item)} aria-pressed={filter===item} className={filter===item?"active":""}>{item}</button>)}</div>
-      <div className="program-list">{visible.map((item)=><article className="program-item" key={item.title}><div><h2>{item.title}</h2><p>{item.description}</p></div><span>{item.category}</span><Link href={`/enroll?subject=${encodeURIComponent(item.title)}`} aria-label={`Enquire about ${item.title}`}>Enquire ↗</Link></article>)}</div>
+    <section className="page-hero"><div className="page-width"><div className="section-kicker light"><span className="red-dot" /> EXPLORE LEARNING</div><h1>Find your<br /><em>way forward<span className="accent-period">.</span></em></h1><p>Explore subject areas where online support can help learners practise and grow in confidence.</p></div></section>
+    <section className="support-contact-banner program-banner" aria-labelledby="program-banner-title">
+      <Image src="/images/pexels-programs-study-4492189.jpg" alt="Student showing notes during an online lesson on a laptop" fill sizes="100vw" className="support-contact-image" />
+      <div className="support-contact-shade" aria-hidden="true" />
+      <div className="support-contact-content page-width">
+        <div className="section-kicker light"><span className="red-dot" /> FIND YOUR FIT</div>
+        <h2 id="program-banner-title">Support for every next step<span className="accent-period">.</span></h2>
+        <p>Browse the areas below, then tell us what you would like to study. We can discuss the right level and availability when you enquire.</p>
+        <Link className="text-link" href="/enroll">Ask about a subject <span aria-hidden="true">↗</span></Link>
+      </div>
     </section>
-    <section className="closing-section"><div className="page-width closing-inner"><div className="section-kicker light"><span className="red-dot" /> LEARN YOUR WAY</div><h2>Learning can happen<br /><em>anywhere.</em></h2><p>See how the online learning experience is designed around real life.</p><Link className="button button-light" href="/online-learning">How online learning works <span aria-hidden="true">↗</span></Link></div></section>
+    <section className="programs-content">
+      <div className="programs-intro page-width"><p>From core subjects to digital skills and exam support, choose an area to explore.</p><span>{visible.length.toString().padStart(2,"0")} AREAS OF SUPPORT</span></div>
+      <div className="program-filters"><div className="program-filters-inner page-width" role="group" aria-label="Filter programs">{filters.map((item)=><button key={item} type="button" onClick={()=>setFilter(item)} aria-pressed={filter===item} className={filter===item?"active":""}>{item}</button>)}</div></div>
+      <div className="program-list page-width">{visible.map((item)=><article className="program-item" key={item.title}><div><h2>{item.title}</h2><p>{item.description}</p></div><span>{item.category}</span><Link href={`/enroll?subject=${encodeURIComponent(item.title)}`} aria-label={`Enquire about ${item.title}`}>Enquire ↗</Link></article>)}</div>
+    </section>
+    <section className="closing-section"><div className="page-width closing-inner"><div className="section-kicker light"><span className="red-dot" /> LEARN YOUR WAY</div><h2>Learning can happen<br /><em>anywhere<span className="accent-period">.</span></em></h2><p>See how the online learning experience is designed around real life.</p><Link className="button button-light" href="/online-learning">How online learning works <span aria-hidden="true">↗</span></Link></div></section>
   </main>;
 }
