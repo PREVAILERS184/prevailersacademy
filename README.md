@@ -35,7 +35,6 @@ The gallery page shows every image in that list, and the home page previews the 
 
 The additional website photos are from [Pexels](https://www.pexels.com/license/), whose license permits website use:
 
-- Home hero: [Annushka Ahuja](https://www.pexels.com/photo/a-girl-studying-in-front-of-a-laptop-8055497/)
 - Learner studying: [Samuel Egbe](https://www.pexels.com/photo/a-young-girl-studying-at-home-14011470/)
 - Online teacher: [Katerina Holmes](https://www.pexels.com/photo/black-teacher-explaining-lesson-during-distance-learning-through-laptop-5905954/)
 

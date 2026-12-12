@@ -15,7 +15,7 @@ export default function Home() {
   return (
     <main>
       <section className="hero" aria-labelledby="hero-title">
-        <Image src="/images/pexels-online-student-8055497.jpg" alt="Student taking notes during an online tutoring session at home" fill priority sizes="100vw" className="hero-image" />
+        <Image src="/online-tutoring-hero.png" alt="Student taking notes during an online tutoring session at home" fill priority sizes="100vw" className="hero-image" />
         <div className="hero-shade" />
         <div className="hero-content page-width">
           <p className="eyebrow light">PREVAILERS ACADEMIA STAR LTD · ONLINE TUTORING</p>
